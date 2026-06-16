@@ -1,0 +1,261 @@
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  background: linear-gradient(135deg, #111, #333);
+  color: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  position: sticky;
+  top: 0;
+}
+
+/* Logo */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #f1c40f;
+}
+
+/* Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.nav-links li a:hover {
+  background: #f1c40f;
+  color: black;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Main container */
+.items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 30px;
+  background: #f4f6f8;
+  min-height: 100vh;
+}
+
+/* Product card */
+.items > div {
+  background: #fff;
+  width: 240px;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+  height: 380px;
+}
+
+/* Hover effect */
+.items > div:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Image */
+.items img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+/* Title */
+.items h2 {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+/* Description */
+.items p {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+/* Price */
+.items h3 {
+  color: #27ae60;
+  font-size: 20px;
+}
+button {
+  background: linear-gradient(135deg, #27ae60, #2ecc71);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Hover effect */
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  background: linear-gradient(135deg, #2ecc71, #27ae60);
+}
+
+/* Click effect */
+button:active {
+  transform: scale(0.95);
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main cart page */
+h1 {
+  text-align: center;
+  margin-top: 20px;
+  color: #333;
+}
+
+/* Empty cart message */
+.empty-cart {
+  text-align: center;
+  font-size: 18px;
+  color: #777;
+  margin-top: 30px;
+}
+
+/* Cart container */
+.cart {
+  max-width: 700px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 10px;
+}
+
+/* Cart item card */
+.cart-item {
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+.cart-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Text */
+.cart-item span {
+  font-size: 16px;
+  color: #333;
+}
+
+/* Buttons container */
+.cart-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+/* Buttons style */
+.cart-buttons button {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* + button */
+.cart-buttons button:nth-child(1) {
+  background: #27ae60;
+  color: white;
+}
+
+/* - button */
+.cart-buttons button:nth-child(2) {
+  background: #f39c12;
+  color: white;
+}
+
+/* x button */
+.cart-buttons button:nth-child(3) {
+  background: #e74c3c;
+  color: white;
+}
+
+/* Hover effect for buttons */
+.cart-buttons button:hover {
+  opacity: 0.8;
+  transform: scale(1.05);
+}
+.total {
+  text-align: center;
+  font-size: 22px;
+  margin-top: 20px;
+  color: #fff;
+  background: linear-gradient(135deg, #27ae60, #2ecc71);
+  padding: 12px 20px;
+  border-radius: 12px;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+.total:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
